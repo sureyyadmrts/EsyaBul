@@ -8,6 +8,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\EsyaBul.Core\EsyaBul.Core.csproj" />
-    <PackageReference Include="DevExpress.Win.Grid" Version="25.2.3" />
+    <PackageReference Include="DevExpress.Win.Grid" Version="26.2.3" />
   </ItemGroup>
 </Project>

@@ -5,7 +5,7 @@ EşyaBul, okulda kaybolan ve bulunan eşyaları takip etmek için geliştirilmi�
 ## Çalıştırma
 
 1. Windows’ta Visual Studio 2026 ve **.NET masaüstü geliştirme** iş yükünü kur. Uygulama .NET 10’u hedefler ve çalıştırmak için .NET 10 Desktop Runtime gerekir.
-2. DevExpress WinForms için geçerli lisansını bilgisayarına kaydet. Bu proje `DevExpress.Win.Grid` 25.2.3 kullanır. [DevExpress lisans kaydı](https://docs.devexpress.com/GeneralInformation/405494/trial-register/set-up-your-dev-express-license-key?v=25.2)
+2. DevExpress WinForms deneme veya lisans anahtarını bilgisayarına kaydet. Bu proje `DevExpress.Win.Grid` 26.2.3 kullanır. [DevExpress lisans kaydı](https://docs.devexpress.com/GeneralInformation/405494/trial-register/set-up-your-dev-express-license-key?v=26.2)
 3. `EsyaBul.sln` dosyasını aç. `EsyaBul.Desktop` projesini başlangıç projesi olarak seç ve **F5** tuşuna bas. Visual Studio, NuGet paketlerini geri yükler.
 
 Komut satırından derleyip açmak için aşağıdaki komutları çalıştır.
